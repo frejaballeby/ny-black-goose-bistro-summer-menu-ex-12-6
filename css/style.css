@@ -1,0 +1,71 @@
+html {
+    font-size: 100%;
+
+}
+
+body {
+    font-family: Verdana, sans-serif;
+
+}
+
+h1 {
+    font: 400 2.5rem "Julius Sans One", Verdana, sans-serif;color: cadetblue;
+
+}
+
+h2 {
+    font-size: 1rem;
+}
+
+dt {
+    font-weight: bold;
+}
+
+dt strong {
+    font-style: italic; color: tomato;
+
+
+}
+.price{color: grey;}
+
+
+.label{color: cadetblue;}
+
+body{font-family: Georgia, serif; line-height: 1.75;}
+
+h1{font:bold 1.5rem "Marko One, Georgia, serif; color: olivedrab"}
+
+h1, h2, #info {text-align: center;}
+
+h2{font-size: 1rem;
+text-transform:uppercase;
+letter-spacing: 5em;
+color: cadetblue;
+
+}
+
+h2+p{
+text-align: center;
+font-style: italic;
+
+}
+
+dt{
+font-weight: bold;
+color: olivedrab;
+}
+
+
+h1{
+font: bold 1.5em "Marko One", Georgia, serif;
+color: olive;
+text-shadow: .1em .1em .05em gainsboro;
+
+
+}
+
+
+
+
+
+
